@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanchonete do Moon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bolha b1"></div>
+<div class="bolha b2"></div>
+<div class="bolha b3"></div>
+
+<!-- Barra do topo com o carrinho -->
+<nav class="topo vidro">
+  <span class="logo">🍔 Lanchonete do Moon</span>
+  <button id="abrir-carrinho" class="btn-carrinho">
+    🛒 <span id="contador">0</span>
+  </button>
+</nav>
+
+<!-- Banner -->
+<header class="banner">
+  <div class="banner-conteudo vidro">
+    <span class="selo">🔥 Feito na hora</span>
+    <h1>Fome de quê hoje?</h1>
+    <p>Monte seu pedido do seu jeito e envie direto pelo WhatsApp.</p>
+    <a href="#cardapio" class="btn-banner">Ver cardápio</a>
+  </div>
+</header>
+
+<main class="container" id="cardapio">
+  <!-- Abas de categorias -->
+  <div id="abas" class="abas"></div>
+
+  <!-- Grade de produtos (cartoes quadrados) -->
+  <div id="lista-lanches" class="grade"></div>
+</main>
+
+<!-- Fundo escuro atras do carrinho -->
+<div id="fundo" class="fundo"></div>
+
+<!-- Painel lateral do carrinho -->
+<aside id="carrinho" class="carrinho vidro">
+  <div class="carrinho-topo">
+    <h3>Seu pedido</h3>
+    <button id="fechar-carrinho" class="fechar">✕</button>
+  </div>
+
+  <div id="itens-carrinho" class="itens"></div>
+
+  <div class="carrinho-base">
+    <input id="nome-cliente" type="text" placeholder="Seu nome">
+    <input id="observacao" type="text" placeholder="Observação geral (opcional)">
+    <div class="total">
+      <span>Total</span>
+      <strong id="total">R$ 0,00</strong>
+    </div>
+    <button id="botao-whatsapp" disabled>Carrinho vazio</button>
+    <button id="limpar" class="limpar">Limpar carrinho</button>
+  </div>
+</aside>
+
+<!-- Janela para personalizar o produto -->
+<div id="modal-fundo" class="fundo"></div>
+<div id="modal" class="modal vidro">
+  <div class="carrinho-topo">
+    <h3 id="modal-titulo">Personalize</h3>
+    <button id="fechar-modal" class="fechar">✕</button>
+  </div>
+  <div id="lista-opcoes" class="chips"></div>
+  <div class="quantidade">
+    <button id="menos">−</button>
+    <span id="qtd">1</span>
+    <button id="mais">+</button>
+  </div>
+  <button id="adicionar" class="btn-adicionar">Adicionar ao carrinho</button>
+</div>
+
+<div id="aviso" class="aviso vidro"></div>
+
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div>
+      <p class="rodape-titulo">🍔 Lanchonete do Moon</p>
+      <p class="rodape-pequeno">Projeto de treino feito com HTML, CSS e JavaScript.</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Cardápio</p>
+      <p class="rodape-pequeno">Lanches • Frango • Drinks</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Pedidos</p>
+      <p class="rodape-pequeno">Direto pelo WhatsApp</p>
+    </div>
+  </div>
+  <p class="rodape-copy">© 2026 Moon</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
